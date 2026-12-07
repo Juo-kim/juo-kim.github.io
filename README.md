@@ -1,13 +1,11 @@
-# Juo Kim — research portfolio
+# Juo Kim — academic profile
 
-Bilingual academic portfolio, published at **https://juo-kim.github.io/**.
+Bilingual research profile, published at **https://juo-kim.github.io/**.
 
 - English: `/docs/index.html`
 - Korean: `/docs/ko/index.html`
 - Shared styles and publication filters: `/docs/style.css`, `/docs/script.js`
-- Hero artwork: `/docs/assets/atomistic-hero.webp` (PNG master also retained)
-- Research illustrations: `/docs/assets/ions.svg`, `interface.svg`, and `layers.svg`
-- Image generation provenance and prompt: `/docs/assets/README.md`
+- Link preview: `/docs/social-academic.png`
 
 ## Preview
 
@@ -16,11 +14,11 @@ python3 -m http.server 8000 --directory docs
 ```
 
 Open http://localhost:8000/ and http://localhost:8000/ko/.
-This site has no dependencies, build step, backend, cookies, or analytics.
+The website has no dependencies, build step, backend, cookies, or analytics.
 
 ## Update
 
-Edit the English and Korean pages together. Preserve publication titles, author order, DOI links, and authorship roles. Without JavaScript all publications remain visible. With JavaScript, five recent entries appear initially, with a button to reveal the complete list. Search, topic and authorship filters always cover all entries. Direct links reveal their target even when it is initially hidden. When adding papers, update the overview counts, the show-all button text, and `data-kind`, `data-first`, and `data-topic` attributes. Search-result counts are calculated automatically.
+Edit the English and Korean pages together. Preserve publication titles, author order, DOI links, and authorship roles. All 15 publications appear on initial load, with or without JavaScript. Research summaries, conference records, and publication filters can be expanded as needed. Search, topic, and authorship filters cover all entries. Direct links reveal their target even when a filter is active. When adding papers, update the overview counts and the `data-kind`, `data-first`, and `data-topic` attributes. Search-result counts are calculated automatically.
 
 Citation count and h-index are dated OpenAlex snapshots, not live values. Refresh the values and displayed check date together. Preprints are explicitly labeled and are separate from journal article counts.
 
@@ -28,6 +26,6 @@ The repository publishes `main` → `/docs` through GitHub Pages. Pushing change
 
 ## Content and design
 
-Research records originate from the supplied public portfolio. The redesigned layout uses a spacious typographic hero, a generated atomistic sculpture, asymmetric featured studies, expandable research details, a compact publication list, and a paired background/recognition section. It preserves the bilingual content and green visual identity. The site at https://jhsong-code.github.io/ informed the clarity of research presentation and authorship filtering; its code, photography, and paper figures are not used.
+Research records originate from the supplied public portfolio. The layout places the researcher's name, affiliation, and academic links beside a short introduction and complete publication list. Research areas, education, honors, and patents follow. The typography, white background, and restrained link color keep the focus on academic content.
 
-The diagrams are conceptual illustrations, not simulation results or reproduced publication figures. Citation metrics link to their source. Original files in Downloads are unchanged.
+The site at https://jhsong-code.github.io/ informed the clarity of research presentation and authorship filtering; its code, photography, and paper figures are not used. Original files in Downloads are unchanged.
