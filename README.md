@@ -29,3 +29,7 @@ The repository publishes `main` → `/docs` through GitHub Pages. Pushing change
 Research records originate from the supplied public portfolio. The layout places the researcher's name, affiliation, and academic links beside a short introduction and complete publication list. Research areas, education, honors, and patents follow. The typography, white background, and restrained link color keep the focus on academic content.
 
 The site at https://jhsong-code.github.io/ informed the clarity of research presentation and authorship filtering; its code, photography, and paper figures are not used. Original files in Downloads are unchanged.
+
+## Honors and certificates
+
+The official IPESK badge is extracted unchanged from the researcher's certification PDF. Original certificates for IPESK (7 September 2026), the KSME Outstanding Paper Award (7 May 2026), and the KRISS team award (28 August 2023) are available under `/docs/assets/honors/`. The honors section shows all three previews with links to the original PDFs. These are authentic source documents, not generated artwork. Keep dates and the distinction between certification, individual paper recognition, and team recognition when updating.
