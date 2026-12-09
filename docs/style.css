@@ -134,3 +134,16 @@ footer a{margin-left:auto}
 @media(max-width:680px){.profile-recognition{margin-top:18px}.badge-link{max-width:260px}.badge-link img{width:72px;height:72px}.badge-link span{max-width:170px}.honors-link{margin-top:8px}.honor-record{grid-template-columns:82px minmax(0,1fr);gap:16px}.certificate-preview{padding:4px}.certificate-preview img{height:110px}.honor-record h3{font-size:15px}.honor-description{font-size:13px}.honor-issuer{font-size:12px}.honor-links{font-size:12px}nav{gap:16px}nav a{font-size:12px}.profile-metrics{margin-top:15px}}
 @media(max-width:390px){nav{gap:12px}nav a{font-size:11px}.honor-record{grid-template-columns:66px minmax(0,1fr);gap:12px}.certificate-preview img{height:89px}}
 @media print{.profile-recognition{margin-top:12px}.badge-link img{width:64px;height:64px}.honor-record{break-inside:avoid}}
+
+/* Research expertise: two plain keyword lists, with links to supporting work. */
+.expertise-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.expertise-group h3{font-size:17px;padding-bottom:10px;border-bottom:1px solid #aeb7b2}
+.expertise-list{margin-top:17px}
+.expertise-list>div+div{margin-top:18px}
+.expertise-list dt{font-size:15px;line-height:1.5;font-weight:600}
+.expertise-list dd{margin:5px 0 0;font-size:14px;line-height:1.7;color:#3e4742;overflow-wrap:break-word}
+.expertise-evidence{display:block;margin-top:5px;font-size:14px}
+:lang(ko) .expertise-list dd{word-break:keep-all;overflow-wrap:break-word}
+@media(max-width:900px){.expertise-groups{grid-template-columns:1fr;gap:28px}.expertise-list>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px}.expertise-list>div+div{margin-top:14px}.expertise-list dd{margin-top:0}}
+@media(max-width:680px){html{scroll-padding-top:146px}nav{flex-wrap:wrap;gap:5px 17px}nav a{font-size:13px}.expertise-list>div{display:block}.expertise-list dd{margin-top:4px}.expertise-list>div+div{margin-top:17px}}
+@media print{.expertise-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.expertise-group{break-inside:avoid}}
